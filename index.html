@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Открыть письмо</title>
+<style>
+  :root { color-scheme: light dark; --fon: #fff; --tekst: #1b1f24; --tiho: #5b6470; --ssylka: #0f6cbd; }
+  @media (prefers-color-scheme: dark) { :root { --fon: #15181c; --tekst: #e8ebef; --tiho: #9aa4af; --ssylka: #6cb4ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px;
+         background: var(--fon); color: var(--tekst); font: 17px/1.45 -apple-system, system-ui, sans-serif; }
+  main { width: 100%; max-width: 340px; text-align: center; }
+  h1 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 0 0 24px; }
+  p { margin: 0; color: var(--tiho); }
+  #oshibka h1 { margin-bottom: 8px; }
+  a { display: block; padding: 14px 16px; text-decoration: none; }
+  #app { border-radius: 12px; background: #0f6cbd; color: #fff; font-weight: 600; margin-bottom: 4px; }
+  #web { color: var(--ssylka); }
+</style>
+</head>
+<body>
+<main>
+  <div id="gotovo" hidden>
+    <h1 id="zagolovok">Открываю письмо</h1>
+    <a id="app" href="#">Открыть в приложении</a>
+    <a id="web" href="#" rel="noreferrer">Открыть в браузере</a>
+  </div>
+  <div id="oshibka" hidden>
+    <h1>Не получилось открыть письмо</h1>
+    <p>В ссылке нет номера письма. Попроси прислать его ещё раз.</p>
+  </div>
+  <noscript><p>Чтобы открыть письмо, включи JavaScript в браузере.</p></noscript>
+</main>
+<script src="pismo.js" defer></script>
+</body>
+</html>
